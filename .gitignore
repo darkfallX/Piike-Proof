@@ -1,0 +1,17 @@
+node_modules/
+node_modules.partial/
+public/merchant/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+data/
+screenshots/
+test-results/
+playwright-report/
+next-env.d.ts
+*.log
+*.zip
+SPEC.md
+AGENTS.md
+CONCEPT.md
