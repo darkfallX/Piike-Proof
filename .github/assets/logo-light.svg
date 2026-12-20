@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="84" viewBox="0 0 424 84" fill="none" role="img" aria-label="Piike Proof">
+  <rect x="6" y="10" width="64" height="64" rx="16" fill="#4A2040"/>
+  <g transform="translate(20, 22) scale(1.05)">
+    <path d="M3 32V8l9-5v24zM15 3h8a10 10 0 0 1 0 20h-8v-8h8a2 2 0 1 0 0-4h-8Z" fill="#FAF6F2"/>
+    <path d="M15 26h9l-9 6z" fill="#A7E8D7"/>
+  </g>
+  <text x="90" y="56" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.6" fill="#121014">PIIKE</text>
+  <text x="218" y="56" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="500" letter-spacing="-1.2" fill="#4A2040">Proof</text>
+  <rect x="338" y="29" width="76" height="28" rx="14" fill="#D6F4EA" stroke="#0A7B5C" stroke-opacity="0.35"/>
+  <circle cx="354" cy="43" r="4" fill="#0A7B5C"/>
+  <text x="366" y="47.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#064E3B">LIVE</text>
+</svg>
